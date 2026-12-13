@@ -1,27 +1,23 @@
 <div align="center">
 
-<a href="https://github.com/thafrancisco">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0F7C6C¢er=true&vCenter=true&width=750&lines=Thamirys+Francisco+%7C+Business+Intelligence;Power+BI+%E2%80%A2+Microsoft+Fabric+%E2%80%A2+SQL+%E2%80%A2+Python;Supply+Chain%2C+Retail+%26+Industrial+Analytics" alt="Typing SVG" />
-</a>
+# Thamirys Francisco
+
+**Business Intelligence Analyst** • São Paulo, Brasil
 
 <p>
-  <strong>Business Intelligence Analyst</strong> • São Paulo, Brasil
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Fabric" />
-  <img src="https://img.shields.io/badge/DAX_%26_Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="DAX" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <kbd>Power BI</kbd>  
+  <kbd>Microsoft Fabric</kbd>  
+  <kbd>DAX & Power Query</kbd>  
+  <kbd>SQL Server</kbd>  
+  <kbd>BigQuery</kbd>  
+  <kbd>Python</kbd>  
+  <kbd>Tableau</kbd>  
+  <kbd>Git</kbd>
 </p>
 
 <p>
   <a href="https://www.linkedin.com/in/thamirys-francisco/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
@@ -48,5 +44,5 @@
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thafrancisco&layout=compact&theme=transparent&title_color=0F7C6C&text_color=8B949E&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thafrancisco&layout=compact&theme=transparent&title_color=0F7C6C&text_color=8B949E&hide_border=true" alt="Most Used Languages" />
 </div>
